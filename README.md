@@ -164,7 +164,17 @@ This project is licensed under the MIT License.
 For the original Python experiments, cite the preprint below.
 
 ```bibtex
-@article{Kuznetsov_2025, title={Efficient Denial of Service Attack Detection in IoT using Kolmogorov-Arnold Networks}, url={http://arxiv.org/abs/2502.01835}, DOI={10.48550/arXiv.2502.01835}, note={arXiv:2502.01835 [cs]}, number={arXiv:2502.01835}, publisher={arXiv}, author={Kuznetsov, Oleksandr}, year={2025}, month=feb }
+@misc{Kuznetsov_2025,
+  author        = {Kuznetsov, Oleksandr},
+  title         = {{Efficient Denial of Service Attack Detection in IoT using Kolmogorov-Arnold Networks}},
+  year          = {2025},
+  month         = feb,
+  howpublished  = {arXiv:2502.01835 [cs]},
+  archivePrefix = {arXiv},
+  eprint        = {2502.01835},
+  doi           = {10.48550/arXiv.2502.01835},
+  url           = {https://arxiv.org/abs/2502.01835}
+}
 ```
 
 ## Contact
