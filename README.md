@@ -1,5 +1,15 @@
 # DoS Attack Detection using Kolmogorov-Arnold Networks (KAN)
 
+## Publications
+
+The original Python experiments on this branch are described in [arXiv:2502.01835](https://arxiv.org/abs/2502.01835). The [LUT deployment branch](https://github.com/KuznetsovKarazin/kan-dos-detection/tree/lut-v2) covers microcontroller inference.
+
+O. Kuznetsov. [LUT-Compiled Kolmogorov-Arnold Networks for Lightweight DoS Detection on IoT Edge Devices](https://doi.org/10.1109/JIOT.2026.3744837). *IEEE Internet of Things Journal* (2026).
+
+### Related research
+
+For the training pipeline used in the segment-wise LUT study, see the [frozen DoS snapshot](https://github.com/KuznetsovKarazin/kan-dos-detection/tree/ncaa-r1-dos-20260815) and the [method paper](https://doi.org/10.1007/s00521-026-12683-y).
+
 ## Overview
 
 Implementation of an advanced Intrusion Detection System (IDS) for IoT using Kolmogorov-Arnold Networks. The system is designed to detect Denial of Service (DoS) attacks with high accuracy while maintaining minimal computational overhead.
@@ -135,7 +145,23 @@ This project is licensed under the MIT License.
 
 ## Citation
 
-If you use this work in your research, please cite:
+<details>
+<summary>Cite the article (BibTeX)</summary>
+
+```bibtex
+@article{kuznetsov2026lutdos,
+  author  = {Kuznetsov, Oleksandr},
+  title   = {{LUT-Compiled Kolmogorov-Arnold Networks for Lightweight DoS Detection on IoT Edge
+             Devices}},
+  journal = {IEEE Internet of Things Journal},
+  year    = {2026},
+  doi     = {10.1109/JIOT.2026.3744837}
+}
+```
+
+</details>
+
+For the original Python experiments, cite the preprint below.
 
 ```bibtex
 @article{Kuznetsov_2025, title={Efficient Denial of Service Attack Detection in IoT using Kolmogorov-Arnold Networks}, url={http://arxiv.org/abs/2502.01835}, DOI={10.48550/arXiv.2502.01835}, note={arXiv:2502.01835 [cs]}, number={arXiv:2502.01835}, publisher={arXiv}, author={Kuznetsov, Oleksandr}, year={2025}, month=feb }
