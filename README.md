@@ -6,7 +6,7 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)](https://python.org)
 [![PlatformIO](https://img.shields.io/badge/PlatformIO-ESP32--C3%20%7C%20AVR-orange)](https://platformio.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
-[![Paper](https://img.shields.io/badge/Paper-IEEE%20IoT%20Journal-blue)](https://doi.org/10.1016/j.neucom.2026.133774)
+[![Paper](https://img.shields.io/badge/Paper-IEEE%20IoT%20Journal-blue)](https://doi.org/10.1109/JIOT.2026.3744837)
 
 ---
 
@@ -338,7 +338,7 @@ If you use this work, please cite both:
   title   = {{LUT}-Compiled {Kolmogorov}-{Arnold} Networks for Lightweight {DoS} Detection on {IoT} Edge Devices},
   journal = {IEEE Internet of Things Journal},
   year    = {2026},
-  note    = {Under review}
+  doi     = {10.1109/JIOT.2026.3744837}
 }
 ```
 
